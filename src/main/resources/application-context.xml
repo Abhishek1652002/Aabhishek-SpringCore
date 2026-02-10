@@ -5,12 +5,41 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 	<!-- bean definitions here -->
+	
+	
+	  <bean name="add" class="com.my.spring.model.Address">
+	
+	<property name="city" value="Noida"/>
+	<property name="state" value="UP"/>
+	
+	</bean>
+	
+	
+	 <bean name="add1" class="com.my.spring.model.Address">
+	
+	<property name="city" value="Hapur"/>
+	<property name="state" value="UP"/>
+	
+	</bean>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 
 	<bean name="emp" class="com.my.spring.model.Employee">
 	
 	<property name="id" value="1077"/>
 	<property name="name" value="Atul"/>
 	<property name="gender" value="male"/>
+	<property name="address" ref="add"/>
 	
 	
 	</bean>
@@ -20,6 +49,7 @@
 	<constructor-arg name="id" value="2087"/>
 	<constructor-arg name="name" value="Abhishek"/>
 	<constructor-arg name="gender" value="male"/>
+	<constructor-arg name="address" ref="add1"/>
 	
 	
 	</bean>

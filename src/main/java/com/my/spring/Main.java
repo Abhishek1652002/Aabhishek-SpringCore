@@ -19,6 +19,7 @@ public class Main {
         Employee bean1=ioc.getBean("emp1",Employee.class);   
 		
 		System.out.println(bean1);
+		
 	
 		
      
